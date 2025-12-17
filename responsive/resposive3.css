@@ -1,0 +1,235 @@
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+.primero{
+    width: 100%;    
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;  
+    background-color: #ECE0CF;
+}
+
+.menu{
+    width: 100%;
+    height: 50px;
+}
+
+.cta-container{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.img{
+    width: 100%;
+    height: 600px;
+    position: absolute;
+}
+.text{ 
+    position: relative;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    width: 40px;
+    
+}
+a, button, input[type="submit"], .hamburger {
+    cursor: pointer;
+}
+header {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hamburger {
+    display: none; 
+    background: none;
+    border: none;
+    font-size: 24px;
+}
+.nav{
+    width: 100%;
+    height: 50px;
+}
+.menu {
+    width: 100%;
+    height: 35px;
+    list-style: none;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    background-color: #1a0c01;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 90px;
+    border-right: 1px solid;
+    transition: background-color 0.2s linear;
+}
+
+.menu li a:hover {
+    background-color: var(--hover-light);
+}
+
+.cta-container {
+    height: 70vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+
+    /* imagen del perro */
+    background-image: url('perro.jpg');
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover ;
+    
+
+}
+
+.cta-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 1;
+}
+
+.cta-container h1, .cta-container p {
+    position: relative; 
+    z-index: 2;
+    margin: 0;
+}
+
+/* Estilos específicos para el título H1 */
+.cta-container h1 {
+    font-size: 3em;
+    padding: 10px 20px;
+    background-color: rgba(236, 224, 207, 0.5); /* Color de fondo con transparencia */
+    /* Sombra de texto */
+    text-shadow: 8px 4px 6px var(--hover-light);
+    margin-bottom: 20px;
+}
+
+/* --- Footer --- */
+.footer-copy {
+    background-color: #f57c00;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer {
+    background-color: rgb(189, 149, 149);
+    color: white;
+    padding: 40px 5%;
+}
+
+.footer-menu {
+    display: grid; /* Maquetado usando Grid para las columnas del footer */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.footer-menu a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s linear;
+}
+
+.footer-menu a:hover {
+    color: var(--hover-light);
+}
+
+/* --- Formulario de Contacto --- */
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: transform 0.25s ease-in-out;
+}
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+    transform: scale(1.02); /* Escala ligeramente menor para mejor usabilidad */
+}
+
+.contact-form button {
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1em;
+    transition: background-color 0.2s linear;
+}
+
+.contact-form button:hover {
+    background-color: var(--hover-light);
+}
+
+/* Autofoco en el primer input (el del nombre) */
+.contact-form input[name="nombre"]:focus {
+    outline: 2px solid var(--hover-light);
+}
+
+/* --- Responsividad (Móvil) --- */
+@media (max-width: 850px) {
+    .primero{
+        width: 100%;
+    }
+    .logo{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+
+    }
+    .menu {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        position: absolute;
+        background-color: #1a0c01;
+    }
+
+    .menu li a {
+        padding: 15px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .hamburger {
+        display: block; /* Mostrar hamburguesa */
+        
+    }
+    .footer-menu{
+        display: flex;
+        justify-content: flex-start;
+        flex-direction: column;
+        
+    }
+}
+
+@import url('fonts.googleapis.com');
